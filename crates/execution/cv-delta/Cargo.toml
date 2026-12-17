@@ -20,6 +20,7 @@ alloy-consensus = { workspace = true }
 reth-execution-types = { workspace = true }
 reth-exex = { workspace = true }
 reth-node-api = { workspace = true }
+revm-database = { workspace = true }
 base-common-consensus = { workspace = true }
 base-node-runner = { workspace = true }
 

@@ -4236,6 +4236,7 @@ dependencies = [
  "reth-execution-types",
  "reth-exex",
  "reth-node-api",
+ "revm-database",
  "serde_json",
  "tracing",
 ]
